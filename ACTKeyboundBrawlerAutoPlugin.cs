@@ -10,7 +10,7 @@ using Advanced_Combat_Tracker;
 
 [assembly: AssemblyTitle("ACTKeyboundBrawlerAuto")]
 [assembly: AssemblyDescription("FFXIV 国服魔光键影词表收集与可选自动输入插件")]
-[assembly: AssemblyVersion("0.4.5.1")]
+[assembly: AssemblyVersion("0.4.5.3")]
 
 namespace ACTKeyboundBrawlerAuto
 {
